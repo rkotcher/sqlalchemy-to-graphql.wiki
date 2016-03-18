@@ -1,8 +1,8 @@
 Welcome to the sqlalchemy-to-graphql wiki!
 
 The most pressing TODO items include (mark as completed):
-1. String / Integer support
-2. Foreign Key support
+*String / Integer support
+*Foreign Key support
 
 
 [ ] One-to-many relationship support
